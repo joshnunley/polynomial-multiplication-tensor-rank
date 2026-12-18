@@ -25,11 +25,32 @@ check() {
     exit 1
   fi
 }
-for name in ElevenProducts ShortProducts TightImages ExactShortProducts TightTables MixedSlots HyperplaneLift FiveSeven
+case "${1:-all}" in
+  shift|table|all) ;;
+  *) echo "Usage: $0 [shift|table|all]" >&2; exit 2 ;;
+esac
+check "$here/.." ShortProducts
+for name in DCost DLink DComponent DWindow DSlots DResponse DBalance DSupport DAccount DNeed DEdge UQuad UPlaces UGather UExact UBridge
+do
+  check "$here" "$name"
+done
+if [[ ${1:-all} == shift ]]; then exit 0; fi
+for name in ElevenProducts TightImages ExactShortProducts TightTables MixedSlots HyperplaneLift FiveSeven
 do
   check "$here/.." "$name"
 done
-for name in EBase EPlane ECommon EProbe ERows EThin ERecip EJoint EClash ECopies EMaximum EReplace EEnds ESpecial EEdge EStrip EBands EColumns EReadout EInner EResidual EQuadratic EFour TPoly TGrowth TExpand TLines TBasis TTransfer TLarge TLimit TTest TSeparate TTwo TIndex TLinear TQuot TThree DDimension DTriple DPairs DSplit DBasis DShift DFormula DRelations DRows DCubic DFull DExpand DGroups DCommute DComplement DTernary SBit SFeed SDense SParity SCheck SWords SOutput SHit SCut SPlanes SCase00 SCase01 SCase02 SCase03 SCase04 SCase05 SCase06 SCase07 SCase08 SCase09 SCase10 SCase11 SCase12 SCase13 SCase14 SCase15 SCase16 SCase17 SCase18 SCase19 SCase20 SCase21 SCase22 SCase23 SCase24 SCase25 SCase26 SCase27 SCases ProductFlats ProductSums SBridge Table
+for name in EBase EPlane ECommon EProbe ERows EThin ERecip EJoint EClash ECopies EMaximum EReplace EEnds ESpecial EEdge EStrip ETwo EDual EFour TThree DTernary SBit SFeed SDense SParity SCheck SWords SOutput SHit SCut SBridge Table
+do
+  check "$here" "$name"
+done
+if [[ ${1:-all} == table ]]; then exit 0; fi
+# Lemmas for the finite searches and 878 supplemental square restrictions.
+for name in SPlanes SCase00 SCase01 SCase02 SCase03 SCase04 SCase05 SCase06 SCase07 SCase08 SCase09 SCase10 SCase11 SCase12 SCase13 SCase14 SCase15 SCase16 SCase17 SCase18 SCase19 SCase20 SCase21 SCase22 SCase23 SCase24 SCase25 SCase26 SCase27 SCases ProductFlats ProductSums
+do
+  check "$here" "$name"
+done
+# The three original specialized endings from v0.1.0.
+for name in EBands EColumns EReadout EInner EResidual EQuadratic TPoly TGrowth TExpand TLines TBasis TTransfer TLarge TLimit TTest TSeparate TTwo TIndex TLinear TQuot TAlternative DDimension DTriple DPairs DSplit DBasis DShift DFormula DRelations DRows DCubic DFull DExpand DGroups DCommute DComplement DAlternative
 do
   check "$here" "$name"
 done

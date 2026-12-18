@@ -1,4 +1,4 @@
-import DTernary
+import EFour
 noncomputable section
 namespace Six
 open ShortProducts Finset Module

@@ -24,7 +24,7 @@ theorem reaches.hit (z : reaches d h rs xs)
       apply Prod.ext
       · simp [Prod.fst_sum]
       funext j
-      simp [Prod.snd_sum,sum_apply,MixedSlots.monomial]
+      simp [Prod.snd_sum,Finset.sum_apply,MixedSlots.monomial]
     rw [eq]
     apply Submodule.sum_mem
     intro i _

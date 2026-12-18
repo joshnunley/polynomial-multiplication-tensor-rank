@@ -49,7 +49,7 @@ def reject(f, *args):
     raise AssertionError("undetected corruption")
 
 
-def run(folder, catalogue, full):
+def run(folder, catalogue, full, reference=False):
     xs = json.loads((HERE / "eleven-products.json").read_text())["2,5"]
     upper(xs)
     xs[0][2] ^= 1
@@ -58,7 +58,7 @@ def run(folder, catalogue, full):
     require(keys and keys.endswith(b"\n"), "missing data")
     lift = compile_to(folder, "hyperplane_lifts")
     if full:
-        cover = compile_to(folder, "hyperplane_cover")
+        cover = compile_to(folder, "hyperplane_cover" if reference else "flats")
     rows = keys.splitlines(keepends=True)
     parts = [[row for row in rows if row.startswith(f"{q} ".encode())] for q in CUTS]
     require(all(parts) and rows == sum(parts, []), "missing or unrecognized cut")
@@ -96,6 +96,8 @@ if __name__ == "__main__":
     ap.add_argument("--catalogue", type=Path, default=HERE / "five-seven-cuts.txt")
     ap.add_argument("--lifts-only", action="store_true",
                     help="short partial test, cannot establish the lower bound")
+    ap.add_argument("--reference", action="store_true",
+                    help="use the specialized v0.1.0 coverage program")
     args = ap.parse_args()
     with tempfile.TemporaryDirectory(prefix="cut-check-") as folder:
-        run(Path(folder), args.catalogue, not args.lifts_only)
+        run(Path(folder), args.catalogue, not args.lifts_only, args.reference)

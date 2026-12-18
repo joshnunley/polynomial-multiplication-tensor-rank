@@ -10,39 +10,47 @@ F3  3 x 9   15 terms  297 coefficients
 F3  4 x 8   15 terms  352 coefficients
 F3  5 x 7   15 terms  385 coefficients
 F3  6 x 6   15 terms  396 coefficients
-6 by 6
-3780 distinct classes above the three fixed matrices
-Dimension 2   rank 6: 33923   rank 7: 10783   rank 8: 27
-Dimension 3   rank 8: 383088   rank 9: 208140   rank 10: 675
-Dimension 4   rank 11: 1128105   rank 12: 24426
-Dimension 5
-Dimension 2   rank 6: 33923   rank 7: 10783   rank 8: 27
-Dimension 3   rank 7: 299954   rank 8: 383088   rank 9: 208140   rank 10: 675
-Dimension 4   rank 10: 787689   rank 11: 1128105   rank 12: 24426
-Dimension 5
-Excluded all ranks through 16.
-Independent triples of multiple points: 216
-Dimension 3  c=5 count 54  c=6 count 81  c=7 count 81
-Dimension 4  c=7 count 864  c=8 count 252486  c=9 count 972
-Dimension 5  c=10 count 3181263  c=11 count 13005
-Dimension 6
-Four-point starts: 993327
-Dimension 3  c=4 count 861688  c=5 count 130116  c=6 count 1658  c=7 count 81
-Dimension 4  c=6 count 12792090  c=7 count 3647752  c=8 count 324234  c=9 count 3030
-Dimension 5  c=9 count 31262307  c=10 count 5777688  c=11 count 51795
-Dimension 6
-Excluded all ranks through 17 for five by seven.
-line spaces=1809
- h2=23403/58965 h3=598154/598154 h4=6535027/9339242 h5=208690/2502845 cubes=2252955 q=3 spaces=1809
-cut 3 regenerated 1809 keys in 31.99s
-cut 3 spaces=1809 bases=335436 drops=0 lifts=0 in 1.37s
-line spaces=3309
- h2=37962/72774 h3=1259721/1259721 h4=8439776/13701107 h5=334296/2338268 cubes=2314682 q=4 spaces=3309
-cut 4 regenerated 3309 keys in 44.86s
-cut 4 spaces=3309 bases=608891 drops=0 lifts=0 in 2.69s
-line spaces=1889
- h2=37865/72475 h3=1276183/1276183 h4=12697839/16473226 h5=212822/6550999 cubes=2415991 q=9 spaces=1889
-cut 9 regenerated 1889 keys in 80.41s
-cut 9 spaces=1889 bases=262214 drops=0 lifts=0 in 1.19s
+a=6 b=6 cut=0 products=3966 classes=3780 target=13
+dim 1
+dim 2
+dim 3 rank 4=724502 rank 5=110994 rank 6=1577 rank 7=81
+dim 4 rank 7=2006589 rank 8=51300 rank 9=3066
+dim 5
+Excluded through 16 products.
+a=5 b=7 cut=0 products=3934 classes=3700 target=14
+dim 1
+dim 2
+dim 3 rank 4=927322 rank 5=155874 rank 6=1577 rank 7=81
+dim 4 rank 6=13496100 rank 7=4102729 rank 8=324477 rank 9=3030
+dim 5 rank 9=33280851 rank 10=5812041 rank 11=50796
+dim 6
+Excluded through 17 products.
+a=5 b=7 cut=3 products=1900 classes=1646 target=12
+dim 1
+dim 2
+dim 3 rank 4=1903762 rank 5=167886 rank 6=20148 rank 7=309
+dim 4 rank 7=6788575 rank 8=930616 rank 9=22608 rank 10=336
+dim 5 rank 12=42335
+spaces=1809
+cut 3 regenerated 1809 keys in 10.36s
+cut 3 spaces=1809 bases=335436 drops=0 lifts=0 in 1.31s
+a=5 b=7 cut=4 products=1902 classes=1692 target=13
+dim 1
+dim 2 rank 6=16
+dim 3 rank 4=2155063 rank 5=298186 rank 6=27336 rank 7=22154 rank 8=346 rank 9=48
+dim 4 rank 7=15984757 rank 8=1898059 rank 9=688072 rank 10=63964 rank 11=1468
+dim 5 rank 13=96647
+spaces=3309
+cut 4 regenerated 3309 keys in 14.56s
+cut 4 spaces=3309 bases=608891 drops=0 lifts=0 in 2.64s
+a=5 b=7 cut=9 products=1902 classes=1692 target=13
+dim 1
+dim 2 rank 6=21
+dim 3 rank 4=2110083 rank 5=392327 rank 6=44433 rank 7=28636 rank 8=666 rank 9=3
+dim 4 rank 7=21640774 rank 8=2585805 rank 9=1030993 rank 10=30885 rank 11=535
+dim 5 rank 13=54034
+spaces=1889
+cut 9 regenerated 1889 keys in 23.90s
+cut 9 spaces=1889 bases=262214 drops=0 lifts=0 in 1.11s
 tested 1206541 projected bases and the 18-term identity
 coverage regenerated, binary 5-by-7 minimum 18 (finite computation)

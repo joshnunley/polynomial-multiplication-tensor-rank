@@ -1,6 +1,6 @@
-// Read the independent product-space keys from hyperplane_cover.cpp.
+// Read the independent product-space keys from flats.cpp or hyperplane_cover.cpp.
 // Check projection minimality and lift every possible projected basis.
-// No search headers or libraries. Requires C++17. See Section 8 of paper/paper.md.
+// No search headers or libraries. Requires C++17. See Section 7 of paper/paper.md.
 #include <array>
 #include <algorithm>
 #include <cstdlib>

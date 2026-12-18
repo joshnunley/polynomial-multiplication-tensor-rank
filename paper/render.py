@@ -12,7 +12,9 @@ meta = json.loads((root.parent / "metadata/results.json").read_text())
 title = meta["title"]
 source = (root / "paper.md").read_text().strip()
 assert source.startswith("# " + title)
-source = source.replace("**Joshua Nunley** · Research preprint · 18 December 2026 · v0.1.0\n", "", 1)
+byline = "**Joshua Nunley** · Research preprint · 18 December 2026 · v0.2.0"
+assert source.splitlines()[2] == byline
+source = source.replace(byline + "\n", "", 1)
 def tex(text):
     return subprocess.check_output(
         ["pandoc", "-f", "markdown+tex_math_dollars-smart-implicit_figures",
@@ -21,14 +23,15 @@ def tex(text):
 def typeset(md):
     blocks = []
     for para in md.strip().split("\n\n"):
-        if para.startswith("## Verification and scope"):
+        if para.startswith(('## 2.', '### Longer inputs', '## 3.', '## 4.', '## 5.', '### Two endpoint', '## 6.', '### Projected spaces', '## 8.')):
             blocks.append(r"\clearpage" + tex(para))
         elif para.startswith("| "):
             rows = [row.strip().strip('|').split(" | ") for row in para.splitlines()]
             n = len(rows[0])
             assert all(len(row)==n for row in rows if row is not rows[1])
-            spec = 'l' + 'c'*(n-2) + r'>{\raggedright\arraybackslash}X'
-            blocks.append(r"\begin{center}\small\begin{tabularx}{\linewidth}{@{}"+spec+r"@{}}\toprule")
+            spec = 'l' + '>{' + r'\centering\arraybackslash}X'
+            spec = 'l' + spec[1:]*(n-1) if n >= 4 else r'l>{\centering\arraybackslash}X>{\centering\arraybackslash}X'
+            blocks.append(r"\begin{center}\small\setlength{\tabcolsep}{3pt}\begin{tabularx}{\linewidth}{@{}"+spec+r"@{}}\toprule")
             for i,row in enumerate(rows):
                 if i == 1:
                     blocks.append(r"\midrule")
@@ -55,6 +58,8 @@ preamble = r"""\documentclass[11pt,letterpaper]{article}
 \definecolor{ink}{HTML}{172C41}
 \definecolor{accent}{HTML}{05665F}
 \hypersetup{colorlinks=true,urlcolor=accent,linkcolor=ink,pdfauthor={Joshua Nunley}}
+\titleformat{\subsubsection}{\color{accent}\sffamily\bfseries\large}{}{0pt}{}
+\titlespacing*{\subsubsection}{0pt}{9pt plus 2pt}{3pt}
 \titleformat{\section}{\color{ink}\sffamily\bfseries\Large}{}{0pt}{}
 \titleformat{\subsection}{\color{accent}\sffamily\bfseries\large}{}{0pt}{}
 \titlespacing*{\section}{0pt}{14pt plus 2pt}{4pt}
@@ -73,7 +78,7 @@ preamble = r"""\documentclass[11pt,letterpaper]{article}
 \begin{document}
 {\raggedright\sffamily\bfseries\fontsize{25}{28}\selectfont\color{ink} TITLEHERE\par}
 \vspace{3pt}
-{\large Joshua Nunley}\quad{\small\color{accent}\sffamily 18 December 2026\quad / \quad v0.1.0}
+{\large Joshua Nunley}\quad{\small\color{accent}\sffamily 18 December 2026\quad / \quad v0.2.0}
 \par\vspace{4pt}\hrule height .55pt\vspace{4pt}
 """
 with TemporaryDirectory() as out:

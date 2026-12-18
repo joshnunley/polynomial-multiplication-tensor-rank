@@ -1,4 +1,4 @@
-import EQuadratic
+import EDual
 noncomputable section
 namespace ElevenBound
 open ShortProducts TightImages TightTables Finset
@@ -44,7 +44,7 @@ theorem no_sixteen : 16 ∉ ExactShortProducts.costs 2 4 8 := by
   rintro ⟨U,V,W,h⟩
   let P : Program := ⟨U,V,fun i k => W i k,fun x y k => h x y k k.isLt⟩
   obtain ⟨Q,hQ⟩ := P.ordered
-  exact hQ.impossible
+  exact hQ.dual_contradiction
 
 theorem binary_four : IsLeast (ExactShortProducts.costs 2 4 8) 17 := by
   refine ⟨attainable rfl ElevenProducts.upper2_4,?_⟩

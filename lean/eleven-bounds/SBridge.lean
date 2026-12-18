@@ -39,7 +39,7 @@ theorem representation (h : 16 ∈ ExactShortProducts.costs 2 6 6) : Completion 
   apply (Submodule.mem_span_range_iff_exists_fun F).mpr
   refine ⟨fun i => ∑ k : Fin 11, bit x k.val * w i k.val, ?_⟩
   funext i j
-  simp only [sum_apply,Pi.smul_apply,smul_eq_mul,Function.comp_apply,f,matrix,outer,ea,eb,
+  simp only [Finset.sum_apply,Pi.smul_apply,smul_eq_mul,Function.comp_apply,f,matrix,outer,ea,eb,
     sum_mul,hankel]
   rw [sum_comm]
   have hk (k : Fin 11) :
@@ -85,7 +85,7 @@ theorem realization (h : Completion) : 16 ∈ ExactShortProducts.costs 2 6 6 := 
   have val (i j : Fin 6) : ∑ t, w k t * (u t i * v t j) =
       if i.val+j.val=k then 1 else 0 := by
     have a := congrFun (congrFun (hw k) i) j
-    simpa [sum_apply,Pi.smul_apply,smul_eq_mul,matrix,outer,u,v,hankel,
+    simpa [Finset.sum_apply,Pi.smul_apply,smul_eq_mul,matrix,outer,u,v,hankel,
       bit,Nat.testBit_two_pow,eq_comm] using a
   change conv x y k =
     ∑ t, ((∑ i, u t i * x i) * (∑ j, v t j * y j)) * w k t

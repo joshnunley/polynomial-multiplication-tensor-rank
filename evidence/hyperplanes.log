@@ -1,0 +1,5 @@
+orbit [1, 8, 15] inputs (4, 6, 12, 14) common outputs incl zero 32
+orbit [2, 3, 4, 5, 10, 12] inputs (1, 5, 9, 13) common outputs incl zero 2
+orbit [7, 9, 14] inputs (8, 11, 13, 14) common outputs incl zero 1
+orbit [11, 13] inputs (3, 7, 9, 13) common outputs incl zero 8
+residual pivot and final three divisibility checks passed

@@ -1,13 +1,13 @@
 {
-  "title": "Tensor rank of polynomial multiplication with eleven output coefficients over the two smallest fields",
+  "title": "Exact tensor ranks for polynomial multiplication over finite fields",
   "author": "Joshua Nunley",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "date": "2026-12-18",
   "field": "Bilinear complexity / Finite fields",
-  "short_title": "Polynomial multiplication with eleven outputs",
-  "summary": "Exact bilinear ranks of full polynomial multiplication over F2 and F3 for all a+b=12. Ten minima in Lean 4, two with exhaustive C++ lower bounds. Balancing can lower rank.",
-  "problem": "Inputs are arbitrary polynomials with coefficient vectors of positive lengths $a,b$ and $a+b=12$. The output includes all eleven coefficients. The cost counts products of a linear form on each input, with free linear recombination. This is ordinary tensor rank over the stated field. There is no modulus, symmetry restriction or border limit.",
-  "scope": "Lean proves all twelve upper bounds and ten exact minima. The two binary lower bounds marked with a star rely on the coverage arguments in Sections 6 through 8 and executable finite searches. The Lean equivalence in Table.lean isolates both remaining exclusions. Neither exclusion is a Lean theorem.",
+  "short_title": "Polynomial multiplication over finite fields",
+  "summary": "An exact tensor rank formula for full polynomial products over finite fields, including unequal lengths, and the twelve ranks with eleven outputs over F2 and F3. Two binary lower bounds use exhaustive computations.",
+  "problem": "Positive input lengths a=m+1 and b=n+1. The full output has length s+1 with s=m+n. The cost counts products of one linear form per input with free linear recombination, without a modulus, symmetry restriction or border limit.",
+  "scope": "Lean proves both parts of the shift theorem over arbitrary finite fields, all twelve upper bounds and ten exact minima in the eleven-output table. The two binary lower bounds at lengths 5 by 7 and 6 by 6 rely on the mathematical coverage arguments in Sections 6 and 7 and executable searches. The Lean equivalence in Table.lean isolates both remaining exclusions.",
   "keywords": [
     "polynomial-multiplication",
     "tensor-rank",
@@ -72,8 +72,21 @@
   "paper": "paper/paper.pdf",
   "text": "paper/paper.md",
   "ai_disclosure": "AI_USE.md",
-  "status": "Preprint. Substantial AI contribution. No human peer review claimed.",
+  "status": "Research preprint. Substantial AI contribution and fresh-context AI review. Independent human review outstanding.",
   "formal_entries": [
+    {
+      "file": "lean/eleven-bounds/UBridge.lean",
+      "theorems": [
+        "ShiftSpace.costs_eq",
+        "ShiftSpace.edge_lower",
+        "ShiftSpace.edge_exact",
+        "ShiftSpace.length_lower",
+        "ShiftSpace.lengths_capacity",
+        "ShiftSpace.lengths_exact",
+        "ShiftSpace.wide_exact",
+        "ShiftSpace.four_examples"
+      ]
+    },
     {
       "file": "lean/eleven-bounds/Table.lean",
       "theorems": [
@@ -115,5 +128,23 @@
     }
   ],
   "lean_version": "4.33.1",
-  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474"
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "general_theorem": {
+    "field": "any finite field, q elements",
+    "hypotheses": [
+      "q <= m+1",
+      "m <= n",
+      "s = m+n"
+    ],
+    "c": "ceil((s-q)/2)",
+    "e": "max(ceil(n/2),floor(s/3)+1)",
+    "lower": "s+1+min(c,e)",
+    "exact": "s+1+c if c <= e and s <= q^2",
+    "uniform": "s+1+c if q >= 4 and s <= 3*q+4",
+    "wide": "s+1+c if m+1 in {q,q+1} and s <= q^2",
+    "verification": "Lean 4, both directions, no external finite exclusions"
+  },
+  "release": "https://github.com/joshnunley/polynomial-multiplication-tensor-rank/releases/tag/v0.2.0",
+  "guide": "paper/guide.md",
+  "pdf_download": "https://github.com/joshnunley/polynomial-multiplication-tensor-rank/releases/download/v0.2.0/polynomial-multiplication-tensor-rank.pdf"
 }

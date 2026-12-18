@@ -1,0 +1,48 @@
+F2  1 x 11   11 terms  121 coefficients
+F2  2 x 10   15 terms  220 coefficients
+F2  3 x 9   17 terms  297 coefficients
+F2  4 x 8   17 terms  352 coefficients
+F2  5 x 7   18 terms  385 coefficients
+F2  6 x 6   17 terms  396 coefficients
+F3  1 x 11   11 terms  121 coefficients
+F3  2 x 10   14 terms  220 coefficients
+F3  3 x 9   15 terms  297 coefficients
+F3  4 x 8   15 terms  352 coefficients
+F3  5 x 7   15 terms  385 coefficients
+F3  6 x 6   15 terms  396 coefficients
+6 by 6
+3780 distinct classes above the three fixed matrices
+Dimension 2   rank 6: 33923   rank 7: 10783   rank 8: 27
+Dimension 3   rank 8: 383088   rank 9: 208140   rank 10: 675
+Dimension 4   rank 11: 1128105   rank 12: 24426
+Dimension 5
+Dimension 2   rank 6: 33923   rank 7: 10783   rank 8: 27
+Dimension 3   rank 7: 299954   rank 8: 383088   rank 9: 208140   rank 10: 675
+Dimension 4   rank 10: 787689   rank 11: 1128105   rank 12: 24426
+Dimension 5
+Excluded all ranks through 16.
+Independent triples of multiple points: 216
+Dimension 3  c=5 count 54  c=6 count 81  c=7 count 81
+Dimension 4  c=7 count 864  c=8 count 252486  c=9 count 972
+Dimension 5  c=10 count 3181263  c=11 count 13005
+Dimension 6
+Four-point starts: 993327
+Dimension 3  c=4 count 861688  c=5 count 130116  c=6 count 1658  c=7 count 81
+Dimension 4  c=6 count 12792090  c=7 count 3647752  c=8 count 324234  c=9 count 3030
+Dimension 5  c=9 count 31262307  c=10 count 5777688  c=11 count 51795
+Dimension 6
+Excluded all ranks through 17 for five by seven.
+line spaces=1809
+ h2=23403/58965 h3=598154/598154 h4=6535027/9339242 h5=208690/2502845 cubes=2252955 q=3 spaces=1809
+cut 3 regenerated 1809 keys in 29.82s
+cut 3 spaces=1809 bases=335436 drops=0 lifts=0 in 1.28s
+line spaces=3309
+ h2=37962/72774 h3=1259721/1259721 h4=8439776/13701107 h5=334296/2338268 cubes=2314682 q=4 spaces=3309
+cut 4 regenerated 3309 keys in 44.07s
+cut 4 spaces=3309 bases=608891 drops=0 lifts=0 in 2.67s
+line spaces=1889
+ h2=37865/72475 h3=1276183/1276183 h4=12697839/16473226 h5=212822/6550999 cubes=2415991 q=9 spaces=1889
+cut 9 regenerated 1889 keys in 81.14s
+cut 9 spaces=1889 bases=262214 drops=0 lifts=0 in 1.04s
+tested 1206541 projected bases and the 18-term identity
+coverage regenerated, binary 5-by-7 minimum 18 (finite computation)

@@ -1,4 +1,4 @@
-import TThree
+import TAlternative
 noncomputable section
 namespace Disp
 open ShortProducts Finset Module Polynomial
