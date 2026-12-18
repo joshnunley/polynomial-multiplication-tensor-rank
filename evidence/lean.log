@@ -1,0 +1,465 @@
+Lean (version 4.33.1, arm64-apple-darwin24.6.0, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+
+Checking ElevenProducts
+'ElevenProducts.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenProducts.upper2_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenProducts.upper2_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenProducts.upper3_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ShortProducts
+'ShortProducts.width_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortProducts.two_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortProducts.two_ternary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShortProducts.three_binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TightImages
+'TightImages.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightImages.forbid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TightImages.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ExactShortProducts
+'ExactShortProducts.binary_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactShortProducts.ternary_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactShortProducts.binary_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactShortProducts.ternary_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ExactShortProducts.binary_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TightTables
+'TightTables.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking MixedSlots
+'MixedSlots.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixedSlots.slot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking HyperplaneLift
+'HyperplaneLift.exact_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking FiveSeven
+'FiveSeven.representatives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FiveSeven.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EBase
+'ElevenBound.tag_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Program.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EPlane
+'ElevenBound.budget_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.ker_price' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Program.plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ECommon
+'ElevenBound.Program.shared' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Program.paired' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EProbe
+'ElevenBound.read_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Block.Both.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ERows
+'ElevenBound.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EThin
+'ElevenBound.block2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block14' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ERecip
+'ElevenBound.reciprocal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block15' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EJoint
+'ElevenBound.three_bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.lifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.exclude_joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EClash
+'ElevenBound.block11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.block13' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ECopies
+'ElevenBound.Twice.enforces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Twice.only' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EMaximum
+'ElevenBound.Program.no_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Program.nz_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Program.numbering' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EReplace
+'ElevenBound.Program.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Program.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.rational' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EEnds
+'ElevenBound.Fixed.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ESpecial
+'ElevenBound.Fixed.image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.special_preimage' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EEdge
+'ElevenBound.special_kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EStrip
+'ElevenBound.Fixed.strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.low_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.high_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EBands
+'ElevenBound.Fixed.low1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.high8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.low6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.high6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.low2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.high4' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EColumns
+'ElevenBound.Fixed.lowcolumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.highcolumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EReadout
+'ElevenBound.Full.erase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Full.kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Full.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.flat' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EInner
+'ElevenBound.Fixed.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.keys' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EResidual
+'ElevenBound.Fixed.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.full_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EQuadratic
+'ElevenBound.quad_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.remainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.Fixed.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking EFour
+'ElevenBound.pad_to' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.symmetry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.no_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.binary_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenBound.binary_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TPoly
+'Pencil.pack_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.pack_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Circuit.mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TGrowth
+'Pencil.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.seventh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.lower_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TExpand
+'Pencil.small_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TLines
+'Pencil.Arrangement.group_size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Arrangement.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Arrangement.active_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TBasis
+'Pencil.Arrangement.pair_dim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Arrangement.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Arrangement.determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TTransfer
+'Pencil.Arrangement.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Arrangement.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TLarge
+'Pencil.Arrangement.expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Arrangement.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Arrangement.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TLimit
+'Pencil.Arrangement.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Arrangement.no_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Arrangement.survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TTest
+'Pencil.Test.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Test.support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Test.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TSeparate
+'Pencil.Test.error_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.Test.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TTwo
+'Pencil.Arrangement.two_bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TIndex
+'Pencil.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.clean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.arrange' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TLinear
+'Pencil.factored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.linear0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.linear4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.linear7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.linear8' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TQuot
+'Pencil.pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.project_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.cleared' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking TThree
+'Pencil.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.no_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.ternary_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pencil.ternary_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DDimension
+'Disp.small.meet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Frame.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DTriple
+'Disp.Frame.no_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DPairs
+'Disp.Frame.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Frame.only_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DSplit
+'Disp.Frame.direct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Frame.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DBasis
+'Disp.choose_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DShift
+'Disp.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.raise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.unit_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.pack_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.dim_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DFormula
+'Disp.from_scheme' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.delta_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DRelations
+'Disp.Formula.diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.member' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DRows
+'Disp.Formula.free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DCubic
+'Disp.cubic_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.kill_base' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.kill_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DFull
+'Disp.Formula.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.no_wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DExpand
+'Disp.expand_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.dimensions' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DGroups
+'Disp.Formula.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.kill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DCommute
+'Disp.commute_atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.commute_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.commute_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DComplement
+'Disp.Formula.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.second_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.Formula.no_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking DTernary
+'Disp.no_fourteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.ternary_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.ternary_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.ternary_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.ternary_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Disp.ternary_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SBit
+'Six.read_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.read_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.read_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SFeed
+'Six.Feed.pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.Feed.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.Feed.dimension' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SDense
+'Six.Feed.dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.Feed.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SParity
+'Six.detects' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.parity_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.dot_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCheck
+'Six.no_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SWords
+'Six.vec_xor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.Row.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.in_atoms' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SOutput
+'Six.image_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.reaches.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SHit
+'Six.hit_from' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.Hit.trim' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCut
+'Six.reaches.hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.send_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SPlanes
+'Six.Test.rule' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.batch' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase00
+'Six.planes00_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase01
+'Six.planes01_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase02
+'Six.planes02_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase03
+'Six.planes03_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase04
+'Six.planes04_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase05
+'Six.planes05_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase06
+'Six.planes06_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase07
+'Six.planes07_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase08
+'Six.planes08_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase09
+'Six.planes09_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase10
+'Six.planes10_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase11
+'Six.planes11_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase12
+'Six.planes12_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase13
+'Six.planes13_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase14
+'Six.planes14_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase15
+'Six.planes15_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase16
+'Six.planes16_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase17
+'Six.planes17_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase18
+'Six.planes18_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase19
+'Six.planes19_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase20
+'Six.planes20_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase21
+'Six.planes21_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase22
+'Six.planes22_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase23
+'Six.planes23_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase24
+'Six.planes24_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase25
+'Six.planes25_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase26
+'Six.planes26_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCase27
+'Six.planes27_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SCases
+'Six.planes_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ProductFlats
+'ProductFlats.completion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProductFlats.dense_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking ProductSums
+'ProductSums.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking SBridge
+'Six.representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Six.square_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Checking Table
+'ElevenTable.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ElevenTable.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: Please cite the research preprint and identify the version used. See AI_USE.md
+  for contributions.
+type: software
+title: Tensor rank of polynomial multiplication with eleven output coefficients over
+  the two smallest fields (proofs and reproducibility files)
+authors:
+- family-names: Nunley
+  given-names: Joshua
+version: 0.1.0
+date-released: '2026-12-18'
+repository-code: https://github.com/joshnunley/polynomial-multiplication-tensor-rank
+keywords:
+- polynomial-multiplication
+- tensor-rank
+- bilinear-complexity
+- finite-fields
+- algebraic-complexity
+- exhaustive-search
+- lean4
+- mathlib
+preferred-citation:
+  type: unpublished
+  title: Tensor rank of polynomial multiplication with eleven output coefficients
+    over the two smallest fields
+  authors:
+  - family-names: Nunley
+    given-names: Joshua
+  year: 2026
+  version: 0.1.0
+  notes: Research preprint with substantial AI assistance. See AI_USE.md.
+  url: https://github.com/joshnunley/polynomial-multiplication-tensor-rank/blob/v0.1.0/paper/paper.pdf

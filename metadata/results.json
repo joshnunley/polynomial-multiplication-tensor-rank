@@ -1,0 +1,119 @@
+{
+  "title": "Tensor rank of polynomial multiplication with eleven output coefficients over the two smallest fields",
+  "author": "Joshua Nunley",
+  "version": "0.1.0",
+  "date": "2026-12-18",
+  "field": "Bilinear complexity / Finite fields",
+  "short_title": "Polynomial multiplication with eleven outputs",
+  "summary": "Exact bilinear ranks of full polynomial multiplication over F2 and F3 for all a+b=12. Ten minima in Lean 4, two with exhaustive C++ lower bounds. Balancing can lower rank.",
+  "problem": "Inputs are arbitrary polynomials with coefficient vectors of positive lengths $a,b$ and $a+b=12$. The output includes all eleven coefficients. The cost counts products of a linear form on each input, with free linear recombination. This is ordinary tensor rank over the stated field. There is no modulus, symmetry restriction or border limit.",
+  "scope": "Lean proves all twelve upper bounds and ten exact minima. The two binary lower bounds marked with a star rely on the coverage arguments in Sections 6 through 8 and executable finite searches. The Lean equivalence in Table.lean isolates both remaining exclusions. Neither exclusion is a Lean theorem.",
+  "keywords": [
+    "polynomial-multiplication",
+    "tensor-rank",
+    "bilinear-complexity",
+    "finite-fields",
+    "algebraic-complexity",
+    "exhaustive-search",
+    "lean4",
+    "mathlib"
+  ],
+  "results": {
+    "input_lengths": [
+      [
+        1,
+        11
+      ],
+      [
+        2,
+        10
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        8
+      ],
+      [
+        5,
+        7
+      ],
+      [
+        6,
+        6
+      ]
+    ],
+    "output_length": 11,
+    "rank_by_field_order": {
+      "2": [
+        11,
+        15,
+        17,
+        17,
+        18,
+        17
+      ],
+      "3": [
+        11,
+        14,
+        15,
+        15,
+        15,
+        15
+      ]
+    },
+    "upper": "Lean and Python, all twelve",
+    "lower": "Lean except F2 (5,7) and F2 (6,6), which use exhaustive C++",
+    "native_log": "evidence/exhaustive.log"
+  },
+  "repository": "https://github.com/joshnunley/polynomial-multiplication-tensor-rank",
+  "paper": "paper/paper.pdf",
+  "text": "paper/paper.md",
+  "ai_disclosure": "AI_USE.md",
+  "status": "Preprint. Substantial AI contribution. No human peer review claimed.",
+  "formal_entries": [
+    {
+      "file": "lean/eleven-bounds/Table.lean",
+      "theorems": [
+        "ElevenTable.ten",
+        "ElevenTable.boundary"
+      ]
+    },
+    {
+      "file": "lean/FiveSeven.lean",
+      "theorems": [
+        "FiveSeven.boundary"
+      ]
+    },
+    {
+      "file": "lean/eleven-bounds/SBridge.lean",
+      "theorems": [
+        "Six.square_boundary"
+      ]
+    },
+    {
+      "file": "lean/eleven-bounds/EFour.lean",
+      "theorems": [
+        "ElevenBound.binary_four"
+      ]
+    },
+    {
+      "file": "lean/eleven-bounds/TThree.lean",
+      "theorems": [
+        "Pencil.ternary_three"
+      ]
+    },
+    {
+      "file": "lean/eleven-bounds/DTernary.lean",
+      "theorems": [
+        "Disp.ternary_four",
+        "Disp.ternary_five",
+        "Disp.ternary_six"
+      ]
+    }
+  ],
+  "lean_version": "4.33.1",
+  "mathlib_revision": "0df444a360eaa60ab8c11dca51a86af692955474"
+}
